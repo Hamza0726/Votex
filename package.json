@@ -1,0 +1,12 @@
+{
+  "name": "votex-monorepo",
+  "private": true,
+  "version": "0.1.0",
+  "description": "VOTEX — Privacy-Preserving Blockchain-Based Electronic Voting Platform (Frontend Prototype)",
+  "scripts": {
+    "dev:web": "npm --prefix apps/web run dev",
+    "build:web": "npm --prefix apps/web run build",
+    "dev:mobile": "npm --prefix apps/mobile start",
+    "android:mobile": "npm --prefix apps/mobile run android"
+  }
+}
